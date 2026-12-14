@@ -1,0 +1,48 @@
+{
+  "mode": "generate",
+  "audience": "示例研究同行（合成接口演示）",
+  "duration_minutes": 2,
+  "slide_count": 2,
+  "template_pptx": "/absolute/path/to/real-template.pptx",
+  "source_materials": [
+    {"path": "/absolute/path/to/synthetic-material.md", "role": "明示合成材料"}
+  ],
+  "slide_specs": [
+    {
+      "layout": "Title and Content",
+      "role": "研究问题",
+      "title": "合成示例：处理组响应",
+      "claim": "本示例仅演示接口，两个合成观测用于说明原生图表生成。",
+      "bullets": ["数据为合成值，不代表任何真实实验", "纵轴单位为任意单位（a.u.）"],
+      "duration_seconds": 60,
+      "evidence": [
+        {"source": "/absolute/path/to/synthetic-material.md", "locator": "合成数据表第 1 行", "statement": "对照组与处理组分别为 1.20 和 1.80 a.u."}
+      ],
+      "citations": ["合成材料，非公开文献"],
+      "notes": "明确说明合成数据；不推导显著性或机制。",
+      "chart": {
+        "title": "图 1 合成响应",
+        "figure_label": "图 1",
+        "units": "a.u.",
+        "categories": ["对照", "处理"],
+        "series": [{"name": "响应", "values": [1.20, 1.80]}],
+        "number_format": "0.00",
+        "chart_type": "COLUMN_CLUSTERED",
+        "x": 1.0, "y": 2.0, "width": 7.0, "height": 3.5
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "role": "限制",
+      "title": "适用范围",
+      "claim": "该示例只验证软件路径，不能支持科学效果或增益结论。",
+      "bullets": ["检查原生对象、备注、来源定位与预览", "无真实对照，不报告得分或增益"],
+      "duration_seconds": 60,
+      "evidence": [
+        {"source": "/absolute/path/to/synthetic-material.md", "locator": "用途声明", "statement": "材料仅用于合成自测。"}
+      ],
+      "citations": ["合成材料，非公开文献"],
+      "notes": "以限制说明结束。"
+    }
+  ]
+}
